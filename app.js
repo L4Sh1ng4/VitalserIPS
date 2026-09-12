@@ -2,6 +2,8 @@ const specialties = [
   {
     id: 'radiologia',
     name: 'Radiología',
+    image: 'assets/esp-radio.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: equipo de diagnóstico por imágenes',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="2"/></svg>`,
     services: [
       { id: 'ecografias', name: 'Ecografías' },
@@ -10,6 +12,8 @@ const specialties = [
   {
     id: 'medicina-interna',
     name: 'Medicina interna',
+    image: 'assets/esp-medint.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: consulta de medicina interna',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>`,
     services: [
       { id: 'consulta-medicina-interna', name: 'Consulta de medicina interna' },
@@ -18,6 +22,8 @@ const specialties = [
   {
     id: 'gastroenterologia',
     name: 'Gastroenterología',
+    image: 'assets/esp-gastro.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: tecnología para procedimientos especializados',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 12h6"/></svg>`,
     services: [
       { id: 'manometria-anorrectal', name: 'Manometría anorrectal de alta resolución' },
@@ -37,6 +43,8 @@ const specialties = [
   {
     id: 'pediatria',
     name: 'Pediatría',
+    image: 'assets/esp-pediatria.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: cuidado pediátrico temprano',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M12 12v8"/><path d="M8 18h8"/><path d="M8 22h8"/></svg>`,
     services: [
       { id: 'gastro-pediatria', name: 'Gastro pediatría' },
@@ -45,6 +53,8 @@ const specialties = [
   {
     id: 'dermatologia',
     name: 'Dermatología',
+    image: 'assets/esp-derma.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: cuidado dermatológico de la piel',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M2 12h4"/><path d="M18 12h4"/><circle cx="12" cy="12" r="3"/></svg>`,
     services: [
       { id: 'consulta-dermatologica', name: 'Consulta dermatológica' },
@@ -54,6 +64,8 @@ const specialties = [
   {
     id: 'ginecologia',
     name: 'Ginecología',
+    image: 'assets/esp-gineco.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: control prenatal y salud femenina',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M19 12H5"/><path d="M12 5a7 7 0 0 1 7 7"/><path d="M5 12a7 7 0 0 1 7-7"/></svg>`,
     services: [
       { id: 'fetoplacentario', name: 'Fetoplacentario' },
@@ -67,6 +79,8 @@ const specialties = [
   {
     id: 'anestesiologia',
     name: 'Anestesiología',
+    image: 'assets/esp-anest.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: equipo especializado en procedimientos',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/><path d="M12 8v8"/></svg>`,
     services: [
       { id: 'cuidados-paliativos', name: 'Cuidados paliativos' },
@@ -76,6 +90,8 @@ const specialties = [
   {
     id: 'psicologia',
     name: 'Psicología',
+    image: 'assets/esp-psico.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: bienestar emocional y calma',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 8v8"/><path d="M8 12h8"/><path d="M12 16v-4"/></svg>`,
     services: [
       { id: 'consulta-psicologia', name: 'Consulta' },
@@ -84,6 +100,8 @@ const specialties = [
   {
     id: 'psiquiatria',
     name: 'Psiquiatría',
+    image: 'assets/esp-psiquia.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: salud mental y acompañamiento',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><path d="M12 12h.01"/><path d="M12 16h.01"/></svg>`,
     services: [
       { id: 'consulta-psiquiatria', name: 'Consulta' },
@@ -92,6 +110,8 @@ const specialties = [
   {
     id: 'otorrinolaringologia',
     name: 'Otorrinolaringología',
+    image: 'assets/esp-orl.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: valoración de oído, nariz y garganta',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 12h6"/><path d="M9 10h6"/></svg>`,
     services: [
       { id: 'consulta-orl', name: 'Consulta' },
@@ -131,8 +151,12 @@ function renderSpecialties() {
   const grid = document.getElementById('specialtiesGrid');
   if (!grid) return;
 
-  grid.innerHTML = specialties.map(specialty => `
-    <article class="specialty-card" role="listitem" data-specialty="${specialty.id}">
+  grid.innerHTML = specialties.map((specialty, index) => `
+    <article class="specialty-card reveal" role="listitem" data-specialty="${specialty.id}" ${index % 3 === 1 ? 'data-reveal-delay="100"' : index % 3 === 2 ? 'data-reveal-delay="200"' : ''}>
+      <figure class="specialty-photo">
+        <img src="${specialty.image}" alt="${specialty.imageAlt}" width="640" height="360" loading="lazy" onerror="this.closest('.specialty-photo').style.display='none'">
+        <figcaption class="img-note">Imagen ilustrativa</figcaption>
+      </figure>
       <button class="specialty-header" aria-expanded="false" aria-controls="${specialty.id}-services" id="${specialty.id}-trigger">
         <div class="specialty-icon">${specialty.icon}</div>
         <div class="specialty-title-wrapper">
@@ -186,60 +210,12 @@ function toggleSpecialty(header) {
   services.hidden = !isExpanded;
 }
 
-function renderServicesDetail() {
-  const wrapper = document.getElementById('accordionWrapper');
-  if (!wrapper) return;
-
-  wrapper.innerHTML = specialties.map(specialty => `
-    <article class="accordion-item" data-specialty="${specialty.id}">
-      <button class="accordion-header" aria-expanded="false" aria-controls="${specialty.id}-panel" id="${specialty.id}-trigger">
-        <div class="accordion-icon">${specialty.icon}</div>
-        <div class="accordion-title-wrapper">
-          <h3 class="accordion-title">${specialty.name}</h3>
-          <span class="accordion-count">${specialty.services.length} servicio${specialty.services.length !== 1 ? 's' : ''}</span>
-        </div>
-        <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-      <div id="${specialty.id}-panel" class="accordion-panel" role="region" aria-labelledby="${specialty.id}-trigger" hidden>
-        <div class="accordion-content">
-          <ul class="services-list">
-            ${specialty.services.map(service => `
-              <li class="service-item">
-                <span class="service-bullet" aria-hidden="true"></span>
-                <span class="service-name">${service.name}</span>
-              </li>
-            `).join('')}
-          </ul>
-        </div>
-      </div>
-    </article>
-  `).join('');
-
-  wrapper.querySelectorAll('.accordion-header').forEach(btn => {
-    btn.addEventListener('click', () => toggleAccordion(btn));
-    btn.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        toggleAccordion(btn);
-      }
-    });
-  });
-}
-
-function toggleAccordion(header) {
-  const item = header.closest('.accordion-item');
-  const isExpanded = item.classList.toggle('expanded');
-  header.setAttribute('aria-expanded', isExpanded);
-  const panel = item.querySelector('.accordion-panel');
-  panel.hidden = !isExpanded;
-}
-
 function renderDifferentials() {
   const grid = document.getElementById('differentialsGrid');
   if (!grid) return;
 
-  grid.innerHTML = differentials.map(item => `
-    <article class="differential-card" role="listitem">
+  grid.innerHTML = differentials.map((item, index) => `
+    <article class="differential-card reveal" role="listitem" ${index === 1 ? 'data-reveal-delay="100"' : index === 2 ? 'data-reveal-delay="150"' : index === 3 ? 'data-reveal-delay="200"' : ''}>
       <div class="differential-icon-wrapper">${item.icon}</div>
       <h3 class="differential-title">${item.title}</h3>
       <p class="differential-description">${item.description}</p>
@@ -312,28 +288,29 @@ function initSmoothScroll() {
 }
 
 function initScrollAnimations() {
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
-    document.querySelectorAll('.specialty-card, .accordion-item, .differential-card, .highlight, .info-item').forEach(el => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(20px)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(el);
-    });
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    return;
   }
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const delay = parseInt(entry.target.getAttribute('data-reveal-delay') || '0', 10);
+        if (delay > 0) {
+          entry.target.style.transitionDelay = delay + 'ms';
+        }
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 }
 
 function init() {
   renderSpecialties();
-  renderServicesDetail();
   renderDifferentials();
   initNavbar();
   initSmoothScroll();
