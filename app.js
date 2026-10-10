@@ -147,6 +147,11 @@ const differentials = [
   },
 ];
 
+function getSpecialtyWhatsAppUrl(specialtyName) {
+  const message = `Hola, quiero solicitar una cita de ${specialtyName}.`;
+  return `https://wa.me/573104330746?text=${encodeURIComponent(message)}`;
+}
+
 function renderSpecialties() {
   const grid = document.getElementById('specialtiesGrid');
   if (!grid) return;
@@ -174,11 +179,11 @@ function renderSpecialties() {
             </li>
           `).join('')}
         </ul>
-        <button class="view-all-btn" aria-label="Ver todos los servicios de ${specialty.name}">
-          Ver todos los servicios
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
       </div>
+      <a href="${getSpecialtyWhatsAppUrl(specialty.name)}" class="specialty-cta" target="_blank" rel="noopener noreferrer" aria-label="Agendar cita de ${specialty.name} por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Agendar cita
+      </a>
     </article>
   `).join('');
 
@@ -189,15 +194,6 @@ function renderSpecialties() {
         e.preventDefault();
         toggleSpecialty(btn);
       }
-    });
-  });
-
-  grid.querySelectorAll('.view-all-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const card = btn.closest('.specialty-card');
-      const header = card.querySelector('.specialty-header');
-      toggleSpecialty(header);
     });
   });
 }
