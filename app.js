@@ -1,65 +1,21 @@
 const specialties = [
   {
-    id: 'radiologia',
-    name: 'Radiología',
-    image: 'assets/esp-radio.jpg',
-    imageAlt: 'Imagen ilustrativa de demostración: equipo de diagnóstico por imágenes',
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="2"/></svg>`,
-    services: [
-      { id: 'ecografias', name: 'Ecografías' },
-    ],
-  },
-  {
     id: 'medicina-interna',
     name: 'Medicina interna',
     image: 'assets/esp-medint.jpg',
     imageAlt: 'Imagen ilustrativa de demostración: consulta de medicina interna',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>`,
-    services: [
-      { id: 'consulta-medicina-interna', name: 'Consulta de medicina interna' },
-    ],
+    description: 'Se encarga de la prevención, diagnóstico y tratamiento de enfermedades en adultos, considerando al paciente de manera integral.',
+    slogan: 'Cuida tu salud hoy, para un mejor mañana.',
   },
   {
-    id: 'gastroenterologia',
-    name: 'Gastroenterología',
-    image: 'assets/esp-gastro.jpg',
-    imageAlt: 'Imagen ilustrativa de demostración: tecnología para procedimientos especializados',
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 12h6"/></svg>`,
-    services: [
-      { id: 'manometria-anorrectal', name: 'Manometría anorrectal de alta resolución' },
-      { id: 'manometria-esofagica', name: 'Manometría esofágica de alta resolución' },
-      { id: 'video-capsula', name: 'Video cápsula endoscópica' },
-      { id: 'colonoscopia-total', name: 'Colonoscopia total' },
-      { id: 'colonoscopia-biopsia', name: 'Colonoscopia total con o sin biopsia' },
-      { id: 'egd-biopsia', name: 'Esofagogastroduodenal con o sin biopsia' },
-      { id: 'rectosigmoidoscopia', name: 'Rectosigmoidoscopia' },
-      { id: 'consulta-gastro-adulto-primera', name: 'Consulta de gastroenterología adulto primera vez' },
-      { id: 'consulta-gastro-adulto-control', name: 'Consulta de gastroenterología de control' },
-      { id: 'consulta-gastro-pediatrica-primera', name: 'Consulta de gastroenterología pediátrica primera vez' },
-      { id: 'consulta-gastro-pediatrica-control', name: 'Consulta de gastroenterología pediátrica de control' },
-      { id: 'phmetria', name: 'PH-metría esofágica de 24 horas' },
-    ],
-  },
-  {
-    id: 'pediatria',
-    name: 'Pediatría',
-    image: 'assets/esp-pediatria.jpg',
-    imageAlt: 'Imagen ilustrativa de demostración: cuidado pediátrico temprano',
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M12 12v8"/><path d="M8 18h8"/><path d="M8 22h8"/></svg>`,
-    services: [
-      { id: 'gastro-pediatria', name: 'Gastro pediatría' },
-    ],
-  },
-  {
-    id: 'dermatologia',
-    name: 'Dermatología',
-    image: 'assets/esp-derma.jpg',
-    imageAlt: 'Imagen ilustrativa de demostración: cuidado dermatológico de la piel',
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M2 12h4"/><path d="M18 12h4"/><circle cx="12" cy="12" r="3"/></svg>`,
-    services: [
-      { id: 'consulta-dermatologica', name: 'Consulta dermatológica' },
-      { id: 'procedimientos-dermatologicos', name: 'Procedimientos dermatológicos' },
-    ],
+    id: 'medicina-general',
+    name: 'Medicina general',
+    image: 'assets/esp-medgen.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: médico general en consulta',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>`,
+    description: 'Es la atención médica integral para toda la familia. Previene, diagnostica y trata enfermedades comunes, mejorando tu bienestar y calidad de vida.',
+    slogan: 'Tu salud, en manos de expertos.',
   },
   {
     id: 'ginecologia',
@@ -67,25 +23,26 @@ const specialties = [
     image: 'assets/esp-gineco.jpg',
     imageAlt: 'Imagen ilustrativa de demostración: control prenatal y salud femenina',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M19 12H5"/><path d="M12 5a7 7 0 0 1 7 7"/><path d="M5 12a7 7 0 0 1 7-7"/></svg>`,
-    services: [
-      { id: 'fetoplacentario', name: 'Fetoplacentario' },
-      { id: 'consulta-ginecologica', name: 'Consulta ginecológica' },
-      { id: 'ecografia-detalle', name: 'Ecografía de detalle anatómico' },
-      { id: 'ecografia-translucencia', name: 'Ecografía de translucencia nucal' },
-      { id: 'ecografia-transvaginal', name: 'Ecografía transvaginal obstétrica' },
-      { id: 'ecografia-transabdominal', name: 'Ecografía obstétrica transabdominal' },
-    ],
+    description: 'Se encarga de la salud reproductiva de la mujer, la prevención, diagnóstico y tratamiento de enfermedades del sistema genital femenino, además del cuidado durante el embarazo y la planificación familiar.',
+    slogan: 'Tu bienestar femenino, en manos de especialistas.',
   },
   {
-    id: 'anestesiologia',
-    name: 'Anestesiología',
-    image: 'assets/esp-anest.jpg',
-    imageAlt: 'Imagen ilustrativa de demostración: equipo especializado en procedimientos',
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/><path d="M12 8v8"/></svg>`,
-    services: [
-      { id: 'cuidados-paliativos', name: 'Cuidados paliativos' },
-      { id: 'medicina-dolor', name: 'Medicina del dolor' },
-    ],
+    id: 'pediatria',
+    name: 'Pediatría',
+    image: 'assets/esp-pediatria.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: cuidado pediátrico temprano',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M12 12v8"/><path d="M8 18h8"/><path d="M8 22h8"/></svg>`,
+    description: 'Se encarga del cuidado integral de los niños y adolescentes, desde su nacimiento hasta la adolescencia, promoviendo su crecimiento, desarrollo y bienestar.',
+    slogan: 'Porque su salud también es nuestro compromiso.',
+  },
+  {
+    id: 'dermatologia',
+    name: 'Dermatología',
+    image: 'assets/esp-derma.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: cuidado dermatológico de la piel',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M2 12h4"/><path d="M18 12h4"/><circle cx="12" cy="12" r="3"/></svg>`,
+    description: 'Se encarga del cuidado de la piel, el cabello y las uñas, previniendo, diagnosticando y tratando enfermedades como acné, dermatitis, manchas, alopecia y otras afecciones dermatológicas.',
+    slogan: 'Tu piel también merece atención especializada.',
   },
   {
     id: 'psicologia',
@@ -93,19 +50,26 @@ const specialties = [
     image: 'assets/esp-psico.jpg',
     imageAlt: 'Imagen ilustrativa de demostración: bienestar emocional y calma',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 8v8"/><path d="M8 12h8"/><path d="M12 16v-4"/></svg>`,
-    services: [
-      { id: 'consulta-psicologia', name: 'Consulta' },
-    ],
+    description: 'Brindamos acompañamiento profesional para fortalecer tu bienestar emocional, mejorar tus relaciones y afrontar eventos de la vida con herramientas que te ayuden a vivir mejor.',
+    slogan: 'Tu salud mental también es nuestra prioridad.',
   },
   {
-    id: 'psiquiatria',
-    name: 'Psiquiatría',
-    image: 'assets/esp-psiquia.jpg',
-    imageAlt: 'Imagen ilustrativa de demostración: salud mental y acompañamiento',
-    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><path d="M12 12h.01"/><path d="M12 16h.01"/></svg>`,
-    services: [
-      { id: 'consulta-psiquiatria', name: 'Consulta' },
-    ],
+    id: 'laboratorio-clinico',
+    name: 'Laboratorio clínico',
+    image: 'assets/esp-lab.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: equipos de laboratorio clínico',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v18"/><path d="M15 3v18"/><path d="M4 8h16"/><path d="M4 16h16"/></svg>`,
+    description: 'Realizamos exámenes de laboratorio con tecnología avanzada y personal especializado, para brindar resultados confiables que apoyen un diagnóstico oportuno y un mejor cuidado de tu salud.',
+    slogan: 'Resultados precisos, confiables y a tiempo.',
+  },
+  {
+    id: 'imagenologia',
+    name: 'Imagenología',
+    image: 'assets/esp-radio.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: equipo de diagnóstico por imágenes',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="2"/></svg>`,
+    description: 'Realizamos ecografías de manera segura y confiable, con equipos de última tecnología, para un diagnóstico oportuno y un mejor cuidado de tu salud.',
+    slogan: 'Imágenes claras, resultados confiables.',
   },
   {
     id: 'otorrinolaringologia',
@@ -113,10 +77,35 @@ const specialties = [
     image: 'assets/esp-orl.jpg',
     imageAlt: 'Imagen ilustrativa de demostración: valoración de oído, nariz y garganta',
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 12h6"/><path d="M9 10h6"/></svg>`,
-    services: [
-      { id: 'consulta-orl', name: 'Consulta' },
-      { id: 'procedimientos-basicos', name: 'Procedimientos básicos' },
-    ],
+    description: 'Atendemos y tratamos las afecciones del oído, nariz, garganta y vías respiratorias superiores, con un enfoque profesional y humano.',
+    slogan: 'Diagnóstico preciso y tratamiento oportuno.',
+  },
+  {
+    id: 'psiquiatria',
+    name: 'Psiquiatría',
+    image: 'assets/esp-psiquia.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: salud mental y acompañamiento',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><path d="M12 12h.01"/><path d="M12 16h.01"/></svg>`,
+    description: 'Brindamos acompañamiento profesional para el manejo de la salud mental, con un enfoque integral, humano y cercano, orientado a mejorar tu bienestar emocional y calidad de vida.',
+    slogan: 'Atención profesional, segura y confidencial.',
+  },
+  {
+    id: 'gastroenterologia',
+    name: 'Gastroenterología',
+    image: 'assets/esp-gastro.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: tecnología para procedimientos especializados',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 12h6"/></svg>`,
+    description: 'Atención especializada para prevenir, evaluar y tratar enfermedades del sistema digestivo, como el estómago, los intestinos, el hígado, la vesícula y el páncreas.',
+    slogan: 'Evaluación, diagnóstico y tratamiento oportuno, para tu bienestar.',
+  },
+  {
+    id: 'gastroenterologia-pediatrica',
+    name: 'Gastroenterología pediátrica',
+    image: 'assets/esp-gastroped.jpg',
+    imageAlt: 'Imagen ilustrativa de demostración: atención digestiva infantil',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M12 12v8"/><path d="M8 18h8"/></svg>`,
+    description: 'Atención especializada para prevenir, evaluar y tratar enfermedades del sistema digestivo en niños y adolescentes, como el estómago, intestinos, hígado y vías biliares.',
+    slogan: 'Atención profesional, segura y confiable.',
   },
 ];
 
@@ -162,23 +151,17 @@ function renderSpecialties() {
         <img src="${specialty.image}" alt="${specialty.imageAlt}" width="640" height="360" loading="lazy" onerror="this.closest('.specialty-photo').style.display='none'">
         <figcaption class="img-note">Imagen ilustrativa</figcaption>
       </figure>
-      <button class="specialty-header" aria-expanded="false" aria-controls="${specialty.id}-services" id="${specialty.id}-trigger">
+      <button class="specialty-header" aria-expanded="false" aria-controls="${specialty.id}-description" id="${specialty.id}-trigger">
         <div class="specialty-icon">${specialty.icon}</div>
         <div class="specialty-title-wrapper">
           <h3 class="specialty-title">${specialty.name}</h3>
-          <span class="specialty-count">${specialty.services.length} servicio${specialty.services.length !== 1 ? 's' : ''}</span>
+          <span class="specialty-hint">Toca para conocer más</span>
         </div>
         <svg class="specialty-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
       </button>
-      <div id="${specialty.id}-services" class="specialty-services" role="region" aria-label="Servicios de ${specialty.name}" hidden>
-        <ul>
-          ${specialty.services.map(service => `
-            <li class="specialty-service-item">
-              <span class="specialty-service-bullet" aria-hidden="true"></span>
-              <span class="specialty-service-name">${service.name}</span>
-            </li>
-          `).join('')}
-        </ul>
+      <div id="${specialty.id}-description" class="specialty-description" role="region" aria-label="Descripción de ${specialty.name}" hidden>
+        <p>${specialty.description}</p>
+        <div class="specialty-callout" aria-label="Destacado"><strong>${specialty.slogan}</strong></div>
       </div>
       <a href="${getSpecialtyWhatsAppUrl(specialty.name)}" class="specialty-cta" target="_blank" rel="noopener noreferrer" aria-label="Agendar cita de ${specialty.name} por WhatsApp">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
@@ -202,8 +185,8 @@ function toggleSpecialty(header) {
   const card = header.closest('.specialty-card');
   const isExpanded = card.classList.toggle('expanded');
   header.setAttribute('aria-expanded', isExpanded);
-  const services = card.querySelector('.specialty-services');
-  services.hidden = !isExpanded;
+  const description = card.querySelector('.specialty-description');
+  description.hidden = !isExpanded;
 }
 
 function renderDifferentials() {
@@ -314,7 +297,37 @@ function init() {
   initSmoothScroll();
   initScrollAnimations();
   initHighlights();
+  initMapEmbed();
   setCurrentYear();
+}
+
+function initMapEmbed() {
+  const map = document.querySelector('.map-embed');
+  const iframe = map?.querySelector('iframe[data-src]');
+  if (!map || !iframe) return;
+
+  const loadMap = () => {
+    const mapUrl = iframe.dataset.src;
+    if (!mapUrl) return;
+
+    iframe.loading = 'eager';
+    iframe.src = mapUrl;
+    delete iframe.dataset.src;
+  };
+
+  if (!('IntersectionObserver' in window)) {
+    loadMap();
+    return;
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      loadMap();
+      observer.disconnect();
+    }
+  }, { rootMargin: '1000px 0px' });
+
+  observer.observe(map);
 }
 
 function setCurrentYear() {
