@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://l4sh1ng4.github.io/VitalserIPS/sitemap.xml

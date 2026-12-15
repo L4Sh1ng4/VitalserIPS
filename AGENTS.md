@@ -3,11 +3,11 @@
 Sitio institucional de VITALSER I.P.S. S.A.S. en HTML, CSS y JavaScript. LocalFlow mantiene el proyecto.
 
 - `index.html` contiene la página, SEO y JSON-LD, los diálogos y las plantillas HTML de los textos legales.
-- `app.js` genera las tarjetas a partir de `specialties` y los diferenciales a partir de `differentials`. El contador se calcula desde la misma lista de especialidades. Si cambian los servicios, revisa también los metadatos y JSON-LD de `index.html`.
+- Las tarjetas, el contador y los diferenciales están en `index.html`. `app.js` gestiona las interacciones. Si cambian los servicios, actualiza las tarjetas, el contador y el JSON-LD.
 - `assets/editorial/` contiene los WebP de especialidades y secciones institucionales. Consulta `IMAGENES.md` para la procedencia y las indicaciones de generación.
 - `styles.css` contiene los estilos compartidos y el diseño adaptable. Conserva el logo, el foco visible, la navegación por teclado y la preferencia de movimiento reducido.
 - `assets/distintivos/` guarda los PDF originales. Para actualizar un distintivo, exporta su página a WebP con el mismo nombre, conserva ambos archivos y revisa `badgeUrl` en la especialidad. Si se incorpora un distintivo de varias páginas, adapta la vista previa para mostrarlas todas.
-- `assets/legal/` contiene las versiones PDF descargables. Mantén su texto sincronizado con las plantillas de `index.html`. Los dos documentos están en revisión local y requieren aprobación institucional y confirmación de vigencia antes de publicar.
+- `assets/legal/` contiene las versiones PDF descargables. Mantén su texto sincronizado con las plantillas de `index.html`. La política aprobada rige desde el 14 de diciembre de 2026. La información legal y los términos de uso quedan fuera de la salida pública hasta su aprobación.
 
 ## Ejecución local
 
@@ -17,7 +17,7 @@ Ejecuta `node --check app.js` y comprueba la consola, el menú y las anclas en e
 
 ## Citas y privacidad
 
-Los controles con `data-appointment` abren el mismo diálogo. Tras marcar la autorización, se abre WhatsApp en el +57 310 433 0746 con el mismo mensaje genérico para todas las citas. El Área Comercial atiende en el 323 592 6554 y recibe solicitudes de protección de datos en `coorcomercialvitalserips@gmail.com`.
+Los controles con `data-appointment` abren el mismo diálogo. Tras marcar la autorización, se abre WhatsApp en el +57 310 433 0746 con el mismo mensaje genérico para todas las citas. El Área Comercial atiende en el 323 592 6554. Las solicitudes de protección de datos se reciben en `gerenciavitalserips@gmail.com`.
 
 El sitio es estático y no recoge ni almacena datos de pacientes. La casilla controla el acceso al chat y por sí sola no genera prueba institucional de consentimiento. La conservación de esa prueba queda pendiente para la actualización del flujo de WhatsApp.
 
