@@ -134,6 +134,7 @@ function initDialogs() {
   const body = document.getElementById('document-body');
   const download = document.getElementById('document-download');
   const legalTitles = {
+    'informacion-legal': 'Información legal y términos de uso',
     'politica-datos': 'Política de Tratamiento de Datos Personales',
   };
   const page = document.documentElement;

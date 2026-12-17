@@ -1,4 +1,5 @@
 import argparse
+import re
 from pathlib import Path
 from shutil import copyfile
 
@@ -27,5 +28,11 @@ destination.mkdir(parents=True, exist_ok=False)
 for name in files:
     target = destination / name
     target.parent.mkdir(parents=True, exist_ok=True)
-    copyfile(root / name, target)
+    if name == 'index.html':
+        html = (root / name).read_text(encoding='utf-8')
+        html = re.sub(r'(?m)^ *<a [^\n]*data-document="informacion-legal"[^\n]*</a>\n', '', html)
+        html = re.sub(r'(?s) *<template id="informacion-legal">.*?</template>\n', '', html)
+        target.write_text(html, encoding='utf-8')
+    else:
+        copyfile(root / name, target)
 print(f'{len(files)} archivos públicos en {destination}')
